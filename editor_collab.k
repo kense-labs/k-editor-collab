@@ -1,7 +1,7 @@
 namespace editor_collab;
 
 import std;
-import .internal.core;
+import .internal.editor_collab_core;
 
 struct MergeResult {
     ok:              bool = false,
@@ -25,7 +25,7 @@ fn merge_changes(local_pos: i64, local_site: i64, remote_pos: i64, remote_len: i
         return MergeResult { ok: false, rc: 2, .. };
     }
     if remote_pos < local_pos || (remote_pos == local_pos && remote_site < local_site) {
-        return MergeResult { ok: true, rc: 0, transformed_pos: core::shift_offset(local_pos, remote_len), shifted: true };
+        return MergeResult { ok: true, rc: 0, transformed_pos: editor_collab_core::shift_offset(local_pos, remote_len), shifted: true };
     }
     return MergeResult { ok: true, rc: 0, transformed_pos: local_pos, shifted: false };
 }
