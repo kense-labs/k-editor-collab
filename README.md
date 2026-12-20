@@ -1,6 +1,6 @@
 # k-editor-collab
 
-K1278 · 多人文档同步 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1278 · 多人文档同步 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 多人协同编辑操作转换（OT）位置重定位器，在远端插入先行到达时按确定性客户端 ID 决胜并平移本地插入偏移。
 
@@ -11,7 +11,7 @@ K1278 · 多人文档同步 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import editor_collab;`：
 
 ```sh
-k add kense-labs/k-editor-collab --version "^0.1.0"
+k add kense-labs/k-editor-collab --version "^0.1.1"
 k lock
 k audit
 ```
