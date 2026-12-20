@@ -1,6 +1,6 @@
 package {
     name = "editor_collab"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1278 K 多人文档同步 (用户界面 / 文本编辑器)"
