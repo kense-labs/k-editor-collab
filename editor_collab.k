@@ -10,14 +10,14 @@ struct MergeResult {
     shifted:         bool = false,
 }
 
-fn collab_diagnostic(rc: i64) -> const u8[:] {
+inline fn collab_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_ot_arguments"; }
     if rc == 2 { return "duplicate_site_id"; }
     return "unknown_error";
 }
 
-fn merge_changes(local_pos: i64, local_site: i64, remote_pos: i64, remote_len: i64, remote_site: i64) -> MergeResult {
+inline fn merge_changes(local_pos: i64, local_site: i64, remote_pos: i64, remote_len: i64, remote_site: i64) -> MergeResult {
     if local_pos < 0 || remote_pos < 0 || remote_len <= 0 || local_site <= 0 || remote_site <= 0 {
         return MergeResult { ok: false, rc: 1, .. };
     }
